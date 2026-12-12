@@ -7,4 +7,4 @@ on:
 
 jobs:
   ci:
-    uses: shlinkio/github-actions/.github/workflows/js-lib-publish.yml@main
+    uses: getshlink/github-actions/.github/workflows/js-lib-publish.yml@main
